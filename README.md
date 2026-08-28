@@ -1,3 +1,5 @@
+
+
 # parquet-flinktacular - How to use Parquet in Flink - Guide
 
 The idea of this tutorial is to get you started as quickly as possible. Therefore I setup a [Github repository](https://github.com/FelixNeutatz/parquet-flinktacular). There you can find sample [Maven](http://maven.apache.org/) projects which can serve you as templates for your own projects. 
@@ -20,5 +22,7 @@ So choose your template project, download the corresponding folder and run:
 ~~~bash
 $ mvn clean install package
 ~~~
+
+Run the Maven command from the folder containing the parent `pom.xml`.
 
 The more detailed tutorial can be found [here](https://github.com/FelixNeutatz/parquet-flinktacular/blob/master/tutorial/parquet_flinktacular.pdf) :)
